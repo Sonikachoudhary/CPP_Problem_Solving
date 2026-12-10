@@ -20,6 +20,7 @@ problem-solving skills, arrays, searching, and Object-Oriented Programming.
 | 11 | `day11_even_odd_count.cpp` | Count Even and Odd Elements |
 | 12 | `day12_array_average.cpp` | Average of Array Elements |
 | 13 | `day13_frequency_count.cpp` | Count Frequency of an Element |
+| 14 | `day14_duplicate_elements.cpp` | Find duplicate of an Element |
 
 > 🚀 This table will keep growing as I continue my daily C++ practice.
 
