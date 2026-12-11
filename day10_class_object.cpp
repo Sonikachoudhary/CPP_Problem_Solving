@@ -17,8 +17,8 @@ public:
 int main() {
     Student s1;
 
-    s1.name = "Sonika";
-    s1.age = 20;
+    s1.name = "Monika";
+    s1.age = 24;
     s1.marks = 85.5;
 
     s1.display();
