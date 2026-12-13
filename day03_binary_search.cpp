@@ -6,7 +6,7 @@ int main() {
     int n = 7;
     int key;
 
-    cout << "Enter element to search: ";
+    cout << "Enter element to Search: ";
     cin >> key;
 
     int low = 0, high = n - 1;
@@ -16,7 +16,7 @@ int main() {
         int mid = (low + high) / 2;
 
         if (arr[mid] == key) {
-            cout << "Element found at index " << mid << endl;
+            cout << "Element found at Index " << mid << endl;
             found = true;
             break;
         }
