@@ -5,12 +5,12 @@ int main() {
     int n;
     int even = 0, odd = 0;
 
-    cout << "Enter size of array: ";
+    cout << "Enter size of Array: ";
     cin >> n;
 
     int arr[n];
 
-    cout << "Enter " << n << " elements: ";
+    cout << "Enter " << n << " Elements: ";
 
     for (int i = 0; i < n; i++) {
         cin >> arr[i];
