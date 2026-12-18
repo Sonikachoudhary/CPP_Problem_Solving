@@ -4,7 +4,7 @@ using namespace std;
 int main() {
     int n;
 
-    cout << "Enter number of elements: ";
+    cout << "Enter number of Elements: ";
     cin >> n;
 
     int arr[n];
